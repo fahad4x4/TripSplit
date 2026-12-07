@@ -2,6 +2,8 @@
 
 # TripSplit | قسّم مصاريف الرحلة
 
+[![ci](https://github.com/fahad4x4/TripSplit/actions/workflows/ci.yml/badge.svg)](https://github.com/fahad4x4/TripSplit/actions/workflows/ci.yml)
+
 **English** · [العربية](#arabic)
 
 A lightweight PHP web app for splitting group‑trip expenses fairly. It supports a shared kitty (القطة) **and** members paying out of pocket, computes who owes whom with the fewest practical transfers, and exports Arabic PDF reports. The UI is Arabic (RTL); data lives in a single JSON file, so no database is needed.
